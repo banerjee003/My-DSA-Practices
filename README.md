@@ -167,6 +167,7 @@ gcc filename.c -o output
 | [0141-linked-list-cycle](https://github.com/banerjee003/My-DSA-Practices/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/banerjee003/My-DSA-Practices/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/0169-majority-element) |
+| [0202-happy-number](https://github.com/banerjee003/My-DSA-Practices/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/0387-first-unique-character-in-a-string) |
@@ -215,6 +216,7 @@ gcc filename.c -o output
 | [0142-linked-list-cycle-ii](https://github.com/banerjee003/My-DSA-Practices/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/banerjee003/My-DSA-Practices/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/banerjee003/My-DSA-Practices/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0287-find-the-duplicate-number) |
 | [0443-string-compression](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0567-permutation-in-string) |
@@ -302,6 +304,7 @@ gcc filename.c -o output
 | [0096-unique-binary-search-trees](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0096-unique-binary-search-trees) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/banerjee003/My-DSA-Practices/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/banerjee003/My-DSA-Practices/tree/master/0202-happy-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/banerjee003/My-DSA-Practices/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/0836-rectangle-overlap) |
@@ -820,6 +823,7 @@ gcc filename.c -o output
 | ------- |
 | [0141-linked-list-cycle](https://github.com/banerjee003/My-DSA-Practices/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/banerjee003/My-DSA-Practices/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/banerjee003/My-DSA-Practices/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0287-find-the-duplicate-number) |
 ## Graph Coloring
 |  |

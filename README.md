@@ -309,6 +309,7 @@ gcc filename.c -o output
 | [0628-maximum-product-of-three-numbers](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0877-stone-game) |
+| [1201-ugly-number-iii](https://github.com/banerjee003/My-DSA-Practices/tree/master/1201-ugly-number-iii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/1401-circle-and-rectangle-overlapping) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/1621-number-of-sets-of-k-non-overlapping-line-segments) |
@@ -360,6 +361,7 @@ gcc filename.c -o output
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/banerjee003/My-DSA-Practices/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/1979-find-greatest-common-divisor-of-array) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Hard/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Hard/3312-sorted-gcd-pair-queries) |
@@ -381,6 +383,7 @@ gcc filename.c -o output
 | [0704-binary-search](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0852-peak-index-in-a-mountain-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/banerjee003/My-DSA-Practices/tree/master/1004-max-consecutive-ones-iii) |
+| [1201-ugly-number-iii](https://github.com/banerjee003/My-DSA-Practices/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/banerjee003/My-DSA-Practices/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -391,6 +394,7 @@ gcc filename.c -o output
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/banerjee003/My-DSA-Practices/tree/master/1201-ugly-number-iii) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Hard/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3312-sorted-gcd-pair-queries](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Hard/3312-sorted-gcd-pair-queries) |
@@ -915,4 +919,20 @@ gcc filename.c -o output
 |  |
 | ------- |
 | [1392-longest-happy-prefix](https://github.com/banerjee003/My-DSA-Practices/tree/master/1392-longest-happy-prefix) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/banerjee003/My-DSA-Practices/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/banerjee003/My-DSA-Practices/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/banerjee003/My-DSA-Practices/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/banerjee003/My-DSA-Practices/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->

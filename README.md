@@ -219,6 +219,7 @@ gcc filename.c -o output
 | [0443-string-compression](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0567-permutation-in-string) |
 | [0844-backspace-string-compare](https://github.com/banerjee003/My-DSA-Practices/tree/master/0844-backspace-string-compare) |
+| [0876-middle-of-the-linked-list](https://github.com/banerjee003/My-DSA-Practices/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/banerjee003/My-DSA-Practices/tree/master/0977-squares-of-a-sorted-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/2149-rearrange-array-elements-by-sign) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Hard/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -654,6 +655,7 @@ gcc filename.c -o output
 | [0141-linked-list-cycle](https://github.com/banerjee003/My-DSA-Practices/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/banerjee003/My-DSA-Practices/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/0206-reverse-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/banerjee003/My-DSA-Practices/tree/master/0876-middle-of-the-linked-list) |
 ## Breadth-First Search
 |  |
 | ------- |

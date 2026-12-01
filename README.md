@@ -165,6 +165,7 @@ gcc filename.c -o output
 | [0049-group-anagrams](https://github.com/banerjee003/My-DSA-Practices/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/banerjee003/My-DSA-Practices/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/banerjee003/My-DSA-Practices/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/banerjee003/My-DSA-Practices/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0347-top-k-frequent-elements) |
@@ -211,6 +212,7 @@ gcc filename.c -o output
 | [0088-merge-sorted-array](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/banerjee003/My-DSA-Practices/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/banerjee003/My-DSA-Practices/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/banerjee003/My-DSA-Practices/tree/master/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0287-find-the-duplicate-number) |
@@ -650,6 +652,7 @@ gcc filename.c -o output
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/banerjee003/My-DSA-Practices/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/banerjee003/My-DSA-Practices/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/0206-reverse-linked-list) |
 ## Breadth-First Search
 |  |
@@ -814,6 +817,7 @@ gcc filename.c -o output
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/banerjee003/My-DSA-Practices/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/banerjee003/My-DSA-Practices/tree/master/0142-linked-list-cycle-ii) |
 | [0287-find-the-duplicate-number](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0287-find-the-duplicate-number) |
 ## Graph Coloring
 |  |

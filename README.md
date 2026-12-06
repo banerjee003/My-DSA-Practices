@@ -210,6 +210,7 @@ gcc filename.c -o output
 | [0031-next-permutation](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Hard/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0075-sort-colors) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/banerjee003/My-DSA-Practices/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0088-merge-sorted-array](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/banerjee003/My-DSA-Practices/tree/master/0141-linked-list-cycle) |
@@ -661,6 +662,7 @@ gcc filename.c -o output
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0019-remove-nth-node-from-end-of-list) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/banerjee003/My-DSA-Practices/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0141-linked-list-cycle](https://github.com/banerjee003/My-DSA-Practices/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/banerjee003/My-DSA-Practices/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/0206-reverse-linked-list) |

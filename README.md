@@ -65,6 +65,7 @@ gcc filename.c -o output
 | [0130-surrounded-regions](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0130-surrounded-regions) |
 | [0136-single-number](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0150-evaluate-reverse-polish-notation) |
+| [0152-maximum-product-subarray](https://github.com/banerjee003/My-DSA-Practices/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/0169-majority-element) |
 | [0189-rotate-array](https://github.com/banerjee003/My-DSA-Practices/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0200-number-of-islands) |
@@ -553,6 +554,7 @@ gcc filename.c -o output
 | [0072-edit-distance](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0072-edit-distance) |
 | [0096-unique-binary-search-trees](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0096-unique-binary-search-trees) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/0121-best-time-to-buy-and-sell-stock) |
+| [0152-maximum-product-subarray](https://github.com/banerjee003/My-DSA-Practices/tree/master/0152-maximum-product-subarray) |
 | [0300-longest-increasing-subsequence](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0322-coin-change) |
 | [0410-split-array-largest-sum](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Hard/0410-split-array-largest-sum) |

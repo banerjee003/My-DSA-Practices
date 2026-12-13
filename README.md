@@ -446,6 +446,7 @@ gcc filename.c -o output
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/banerjee003/My-DSA-Practices/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/banerjee003/My-DSA-Practices/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/1910-remove-all-occurrences-of-a-substring) |
 | [1927-sum-game](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/1927-sum-game) |
 | [2409-count-days-spent-together](https://github.com/banerjee003/My-DSA-Practices/tree/master/2409-count-days-spent-together) |

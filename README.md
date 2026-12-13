@@ -152,6 +152,7 @@ gcc filename.c -o output
 | [3718-smallest-missing-multiple-of-k](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/3718-smallest-missing-multiple-of-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/banerjee003/My-DSA-Practices/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/3731-find-missing-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/banerjee003/My-DSA-Practices/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/banerjee003/My-DSA-Practices/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/3875-construct-uniform-parity-array-i) |
@@ -299,6 +300,7 @@ gcc filename.c -o output
 | [3536-maximum-product-of-two-digits](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/3536-maximum-product-of-two-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/banerjee003/My-DSA-Practices/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/3731-find-missing-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/banerjee003/My-DSA-Practices/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/3867-sum-of-gcd-of-formed-pairs) |
 ## Math
 |  |
@@ -336,6 +338,7 @@ gcc filename.c -o output
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/3622-check-divisibility-by-digit-sum-and-product) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/3658-gcd-of-odd-and-even-sums) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/banerjee003/My-DSA-Practices/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/banerjee003/My-DSA-Practices/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/3875-construct-uniform-parity-array-i) |
@@ -520,6 +523,7 @@ gcc filename.c -o output
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Hard/3348-smallest-divisible-digit-product-ii) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/banerjee003/My-DSA-Practices/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/banerjee003/My-DSA-Practices/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Monotonic Stack
 |  |
 | ------- |

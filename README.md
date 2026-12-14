@@ -97,6 +97,7 @@ gcc filename.c -o output
 | [0852-peak-index-in-a-mountain-array](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0852-peak-index-in-a-mountain-array) |
 | [0877-stone-game](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/banerjee003/My-DSA-Practices/tree/master/0904-fruit-into-baskets) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/banerjee003/My-DSA-Practices/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/banerjee003/My-DSA-Practices/tree/master/0977-squares-of-a-sorted-array) |
 | [0983-minimum-cost-for-tickets](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0983-minimum-cost-for-tickets) |
 | [0994-rotting-oranges](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0994-rotting-oranges) |
@@ -181,6 +182,7 @@ gcc filename.c -o output
 | [0567-permutation-in-string](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0567-permutation-in-string) |
 | [0645-set-mismatch](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/0645-set-mismatch) |
 | [0904-fruit-into-baskets](https://github.com/banerjee003/My-DSA-Practices/tree/master/0904-fruit-into-baskets) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/banerjee003/My-DSA-Practices/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1096-brace-expansion-ii](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Hard/1096-brace-expansion-ii) |
 | [1331-rank-transform-of-an-array](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/1331-rank-transform-of-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -253,6 +255,7 @@ gcc filename.c -o output
 | [0410-split-array-largest-sum](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Hard/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/banerjee003/My-DSA-Practices/tree/master/0724-find-pivot-index) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/banerjee003/My-DSA-Practices/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/banerjee003/My-DSA-Practices/tree/master/1004-max-consecutive-ones-iii) |
 | [1480-running-sum-of-1d-array](https://github.com/banerjee003/My-DSA-Practices/tree/master/1480-running-sum-of-1d-array) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/1621-number-of-sets-of-k-non-overlapping-line-segments) |

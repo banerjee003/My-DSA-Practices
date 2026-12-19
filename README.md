@@ -118,6 +118,7 @@ gcc filename.c -o output
 | [1710-maximum-units-on-a-truck](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/1710-maximum-units-on-a-truck) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/banerjee003/My-DSA-Practices/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/banerjee003/My-DSA-Practices/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Easy/1979-find-greatest-common-divisor-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/banerjee003/My-DSA-Practices/tree/master/1991-find-the-middle-index-in-array) |
 | [2029-stone-game-ix](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/2029-stone-game-ix) |
@@ -230,6 +231,7 @@ gcc filename.c -o output
 | [0844-backspace-string-compare](https://github.com/banerjee003/My-DSA-Practices/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/banerjee003/My-DSA-Practices/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/banerjee003/My-DSA-Practices/tree/master/0977-squares-of-a-sorted-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/banerjee003/My-DSA-Practices/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/2149-rearrange-array-elements-by-sign) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Hard/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/3867-sum-of-gcd-of-formed-pairs) |
@@ -456,6 +458,7 @@ gcc filename.c -o output
 | [1844-replace-all-digits-with-characters](https://github.com/banerjee003/My-DSA-Practices/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/1910-remove-all-occurrences-of-a-substring) |
 | [1927-sum-game](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/1927-sum-game) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/banerjee003/My-DSA-Practices/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2409-count-days-spent-together](https://github.com/banerjee003/My-DSA-Practices/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Hard/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/banerjee003/My-DSA-Practices/tree/master/Difficulty:%20Medium/2904-shortest-and-lexicographically-smallest-beautiful-string) |
